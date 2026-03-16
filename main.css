@@ -1,0 +1,86 @@
+
+
+.gridOne {
+    display: grid;
+    grid-template-columns: auto auto;
+    margin-bottom: 100px;
+    margin-top: 20px;
+    background-color: #F0EBEB;
+}
+
+.gridTwo {
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr;
+    margin-bottom: 100px;
+}
+
+.whatever {
+    background-color: red;
+}
+
+.text {
+    background-color: blue;
+}
+
+.i-want {
+    background-color: yellow;
+}
+
+.gridThree {
+    display: grid;
+    grid-template-rows: 1fr 3fr;
+    width: 500px;
+    height: 300px;
+    background-color: #F0EBEB;
+    margin-bottom: 100px;
+}
+
+.grid-three-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    width: 500px;
+    height: 225px;
+    object-fit: cover;
+    display: block;
+}
+
+.gridFour {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    background-color: green;
+    width: 500px;
+    margin-bottom: 100px;
+}
+
+#grid-four-second-text {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.gridFive {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    background-color: #F0EBEB;;
+    width: 500px;
+}
+
+#grid-five-photos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+#grid-five-photos img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.gridSix {
+    font-family: "Lato", Condensed;
+}
+
+
+
+
+
